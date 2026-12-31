@@ -2,7 +2,7 @@
 // opens from the cache instantly and refreshes the cache in the background
 // ("stale-while-revalidate"), so new words show up on the next launch.
 // Bump VERSION only if you add or rename files in SHELL.
-const VERSION = "v13";
+const VERSION = "v14";
 const CACHE = `hanziblocks-${VERSION}`;
 const SHELL = [
   "./",
@@ -21,6 +21,7 @@ const SHELL = [
   "js/topics.js",
   "js/freewrite.js",
   "js/glossary.js",
+  "js/motion.js",
   "js/nav.js",
   "js/pinyin.js",
   "js/practice.js",
