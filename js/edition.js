@@ -12,7 +12,7 @@ export const EDITION = {
   hue: 62, // the earth family (土), as in 块 kuài, "block"
   defaults: { hsk: "classic", meanings: italian ? "both" : "en" },
   pages: { "#/about": () => import("./about.js") },
-  settingsFooter: '<footer class="fine"><a href="#/about">About and privacy</a><span>Property of Pierre</span></footer>',
+  settingsFooter: '<footer class="fine"><a href="#/about">About and privacy</a><span>Property of Pierre · made together with Claude</span></footer>',
   text: {
     count: (n) => `<b>${n}</b> words from HSK 1 to 3. Which one?`,
     missing: "It may be in a higher HSK level, or hiding under another spelling.",
